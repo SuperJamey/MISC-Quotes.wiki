@@ -1,0 +1,3 @@
+# Burgundy Roses: Devotion
+Like red, burgundy roses are a passionate choice for your lover. According to Palomares, the modern meaning behind these stunning, [dark red roses](https://globalrose.com/flowers/d-24-burgundy-rose-50.html) is unconscious beauty. “However, historically in the Victorian era, these dark beauties expressed deep devotion, and they are a unique option in place of traditional red,” he points out. While we’re on the subject of history, find out [why Cupid is the symbol of Valentine’s Day](https://www.rd.com/article/why-is-cupid-the-symbol-of-valentines-day/).
+![image](https://user-images.githubusercontent.com/102421586/216796125-b3fcd7e9-dc74-412d-ba8c-068670c8cf28.png)
