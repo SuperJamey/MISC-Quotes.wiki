@@ -1,0 +1,5 @@
+# Black Roses: Mourning or Chic Style
+Hold on—do black roses really exist? The answer is: sort of. They don’t exist in nature, and what you probably instead have in front of you is a rose that’s actually a super deep purple or burgundy. But for all intents and purposes, these roses are black. Or you may have flowers that have been darkened with dye.
+
+[Black roses](https://globalrose.com/flowers/d-02-black-rose-50.html) are probably the most complicated to decipher. Heavily featured in [fictional stories](https://www.rd.com/list/most-popular-fairy-tale-stories/) over the centuries, they have come to represent everything from mystery and mysticism to death and mourning. While some of their meanings may be negative, they are also unique and can look totally chic in the right arrangement, making them a good choice for non-traditionalists—like those who claim they aren’t super into Valentine’s Day.
+![image](https://user-images.githubusercontent.com/102421586/216796289-d608447a-f60b-45c8-aaa0-3ff08e4edf0e.png)
