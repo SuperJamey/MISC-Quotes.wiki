@@ -1,0 +1,3 @@
+Orange Roses: Fascination
+We already know that red roses represent deep love and yellow roses represent friendship. Since orange is a combo of the two, think about it as a bridge between them, suggests Palomares. “Indicative of passion, energy and fascination, these vibrant flowers show your Valentine that you want your friendship to go to the next level,” he says. Pairing [these beauties](https://urbanstems.com/products/flowers/the-firecracker/FLRL-B-00025.html) with the right [Valentine’s Day message](https://www.rd.com/article/happy-valentines-day-messages/) can also help your cause.
+![image](https://user-images.githubusercontent.com/102421586/216795970-549821de-fc60-42bf-aef1-1c30affbdedd.png)
