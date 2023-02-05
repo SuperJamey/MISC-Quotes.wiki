@@ -1,3 +1,3 @@
-# Yellow roses: Friendship
+# Yellow Roses: Friendship
 A bright and cheery color, yellow is one of the happiest hues when it comes to rose color meanings. “[Yellow roses](https://www.ftd.com/product/ray-of-sunshine-yellow-rose-bouquet-prd-yrb) are great for celebrating [Galentine’s Day](https://www.rd.com/article/galentines-day/),” says Palomares. “This cheerful hue declares, ‘You’re a great friend.'” You might want to stay away from yellow if you’re in a romantic relationship, though, as some people claim they represent jealousy and infidelity. If you want to branch out from roses, here are [flower meanings](https://www.rd.com/list/flower-meanings/) for other types of blooms.
 ![image](https://user-images.githubusercontent.com/102421586/216794821-200d2405-09cc-4f51-866f-f4d58f4aece9.png)
