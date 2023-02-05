@@ -1,0 +1,3 @@
+# Lavender Roses: Unique Love
+Lavender is a less common color than pink or red, making it perfect for expressing your special love. Considered exquisite and rare, it implies that you think the world of the person who’s getting these beauties. “Expressing enchantment, majesty and splendor, [lavender roses](https://www.1800flowers.com/passion-purple-roses-104518) (as well as other hues of purple) will delight the queen in your life,” adds Palomares. If your budget is tight this year, check out these [cheap Valentine’s Day gifts](https://www.rd.com/list/inexpensive-valentines-day-gifts/) that only look expensive.
+![image](https://user-images.githubusercontent.com/102421586/216794867-d51accfd-e5fd-4f10-b46b-33daa9c692de.png)
