@@ -1,0 +1,3 @@
+# Cream Roses: Charm and Thoughtfulness
+While white is often regarded as a color of innocence, cream has a more subtle meaning. “Cream roses symbolize charm and thoughtfulness and are the perfect way to tell someone they are on your mind,” says Palomares. Whether you want to thank someone for doing something special, or simply make them smile, you can’t go wrong with [this rose color](https://globalrose.com/roses/qty-roses?fclr=ivory&fqty=85&gclid). Another way to make someone smile? With one of these [funny Valentine’s Day cards](https://www.rd.com/list/funniest-valentines-day/)!
+![image](https://user-images.githubusercontent.com/102421586/216796098-bd0a1823-37a9-45d9-8178-3d4e41d2180b.png)
