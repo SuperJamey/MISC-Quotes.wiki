@@ -1,0 +1,3 @@
+# Light Pink Roses: Innocence and Appreciation
+Think of [pale pink roses](https://bouqs.com/flowers/roses/lavender-pink-roses) as an alternative to white roses. “They imply innocence, but they also send a message of appreciation,” says Palomares. “These pretty petals are a great [gift for your mom](https://www.rd.com/list/gifts-for-mom/), [sister](https://www.rd.com/list/gifts-for-sister/) or even a [close friend](https://www.rd.com/list/best-friend-gifts-for-every-type-of-friend/).” Because of their light hue, they indicate gentleness, so this rose color is also a good option for a sympathy gift on a sad occasion.
+![image](https://user-images.githubusercontent.com/102421586/216795822-6d505e71-867c-4a31-90f5-ecf6fed30475.png)
